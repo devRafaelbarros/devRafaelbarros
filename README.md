@@ -81,10 +81,9 @@ Meu objetivo é simples: escrever código limpo, criar experiências agradáveis
 <h3 align="center">📈 Gráfico de atividade</h3>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=devRafaelbarros&theme=tokyo-night&hide_border=true" width="100%" alt="Gráfico de atividade do GitHub" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=devRafaelbarros&theme=tokyo-night&hide_border=true" width="100%" alt="Gráfico de atividade do GitHub" />
 </p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" alt="Rodapé" />
 </p>
-
