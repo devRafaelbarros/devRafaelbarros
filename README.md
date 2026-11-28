@@ -30,7 +30,20 @@ Meu objetivo é simples: escrever código limpo, criar experiências agradáveis
 
 ---
 
-<h3 align="center">🤝 Conecte-se</h3>
+<h3 align="center">🤝 Conecte-se</h3> <div align="center">
+
+<h3>🗂️ Projetos em destaque</h3>
+
+| Projeto | O que faz | Links |
+|:--|:--|:--|
+| **Portfólio** | Visual futurista, modo claro/escuro e formulário de contato | [Site](https://devrafaelbarros.github.io/meu-portfolio/) · [Código](https://github.com/devRafaelbarros/meu-portfolio) |
+| **Painel de Transportadora** | Dashboard com indicadores, gráficos, filtros, entregas e frota | [Demo](https://devrafaelbarros.github.io/dashboard-admin/) · [Código](https://github.com/devRafaelbarros/dashboard-admin) |
+| **Painel de Câmbio e Clima** | Consome duas APIs públicas com fetch e async/await | [Demo](https://devrafaelbarros.github.io/painel-api/) · [Código](https://github.com/devRafaelbarros/painel-api) |
+| **Lista de Tarefas** | App em JavaScript com localStorage | [Demo](https://devrafaelbarros.github.io/lista-de-tarefas/) · [Código](https://github.com/devRafaelbarros/lista-de-tarefas) |
+
+</div>
+
+---
 
 <p align="center">
   <a href="https://github.com/devRafaelbarros"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="42"></a>
